@@ -1,0 +1,7 @@
+node_modules/
+dist/
+engine/build/
+app/src/engine/gen/
+app/src/engine/wasm/
+.DS_Store
+.playwright-cli/

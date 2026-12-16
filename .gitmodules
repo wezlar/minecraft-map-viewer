@@ -1,0 +1,6 @@
+[submodule "engine/vendor/java"]
+	path = engine/vendor/java
+	url = https://github.com/xpple/cubiomes.git
+[submodule "engine/vendor/bedrock"]
+	path = engine/vendor/bedrock
+	url = https://github.com/FragrantResult186/cubiomes-bedrock.git
